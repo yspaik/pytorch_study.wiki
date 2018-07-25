@@ -1,3 +1,6 @@
+* 논문 제목: Residual Attention Network for Image Classification 
+* 논문 링크: https://arxiv.org/abs/1704.06904
+* 소스코드: https://github.com/fwang91/residual-attention-network
 1. Introduction
 
 - 배경
