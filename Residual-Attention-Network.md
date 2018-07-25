@@ -29,3 +29,12 @@
 
 3.1. Attention Residual Learning
 
+* 단순히 Attention Module을 CNN출력과 곱하기만 하면 정밀도가 떨어짐
+  - 층이 깊어 질수록 gradient decent가 사라짐
+  - CNN의 중요한 value of features를 약화 될 가능성
+
+• Attention Residual Learning
+• Soft mask branch의 𝑀 𝑥 ∈ [0, 1]이 다음의 역할을하고있다
+1. 특징 량 선택
+2. 소음 억제
+![](https://user-images.githubusercontent.com/9496670/28821012-c46cbcbe-76ee-11e7-9a70-b07138c8c34b.png)
