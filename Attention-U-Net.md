@@ -21,3 +21,6 @@
 * x (encoder로부터 전달된 feature)는 mask를 통과한 알파와 multiply
 * 시그마 1 부분 영역 수식 : 기존 attention mechanism과 동일
 ![](https://raw.githubusercontent.com/yspaik/pytorch_study/master/Attention-Unet.jpg)
+
+* 참고: Additive Attention
+![](https://raw.githubusercontent.com/yspaik/pytorch_study/master/AdditiveAttention.jpg) 
