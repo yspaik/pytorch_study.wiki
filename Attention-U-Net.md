@@ -15,8 +15,9 @@
 * input은 두가지 : g, x
 * x는 encoder로부터 오는 feature
 * g는 decoder부분의 아래로부터 들어오는 gating signal
-
-
-![](https://camo.githubusercontent.com/68bd005ca4e37916718791dfea6e76dca58aac91/68747470733a2f2f7777772e646f632e69632e61632e756b2f7e6f6f323131332f696d672f617474656e74696f6e5f676174652e706e67)
-
-![](pytorch_study/Attention-Unet.jpg)
+* input feature X weight gating input signal X weight + bias 더한 후 → activation 통과 
+* 나온 feature map을 1x1x1 conv로 통과 차원 축소
+* 다시 sigmoid 통과 → attention mask 역할
+* x (encoder로부터 전달된 feature)는 mask를 통과한 알파와 multiply
+* 시그마 1 부분 영역 수식 : 기존 attention mechanism과 동일
+![](https://raw.githubusercontent.com/yspaik/pytorch_study/master/Attention-Unet.jpg)
