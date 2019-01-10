@@ -47,6 +47,8 @@ python version 확인
 python 실행 후
 <code>
 >>> import torch
+
 >>> torch.__version__
+
 '1.0.0'
 </code>
