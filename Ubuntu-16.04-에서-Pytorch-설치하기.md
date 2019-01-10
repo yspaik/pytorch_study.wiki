@@ -45,10 +45,9 @@ pytorch home page에 가면 어떤 명령어로 설치해야 하는지 알려준
 - conda install pytorch torchvision -c pytorch
 python version 확인
 python 실행 후
-<code>
->>> import torch
 
->>> torch.__version__
+   `>>> import torch`
 
-'1.0.0'
-</code>
+   `>>> torch.__version__`
+
+   `'1.0.0'`
