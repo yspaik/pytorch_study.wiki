@@ -40,9 +40,12 @@
 5. pytorch 설치
 pytorch home page에 가면 어떤 명령어로 설치해야 하는지 알려준다.
 
-- conda create -n pytorch python=3.7
-- conda activate pytorch
-- conda install pytorch torchvision -c pytorch
+`- conda create -n pytorch python=3.7`
+
+`- conda activate pytorch`
+
+`- conda install pytorch torchvision -c pytorch`
+
 python version 확인
 python 실행 후
 
